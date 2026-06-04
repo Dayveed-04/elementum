@@ -1,9 +1,9 @@
-import aboutImg1 from "../assets/images/aboutimage1.svg";
-import aboutImg2 from "../assets/images/aboutimage2.svg";
+import aboutImg1 from "../assets/images/aboutImage1.svg";
+import aboutImg2 from "../assets/images/aboutImage2.svg";
 import thinkersUnderline from "../assets/icons/thinkers.svg";
 import topSquare from "../assets/icons/square.svg";
 import bottomTriangle from "../assets/icons/triangle.svg";
-import wave from "../assets/icons/aboutwave.svg";
+import wave from "../assets/icons/aboutWave.svg";
 
 const About = () => {
   return (
