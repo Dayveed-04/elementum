@@ -3,7 +3,7 @@ import aboutImg2 from "../assets/images/aboutimage2.svg";
 import thinkersUnderline from "../assets/icons/thinkers.svg";
 import topSquare from "../assets/icons/square.svg";
 import bottomTriangle from "../assets/icons/triangle.svg";
-import wave from "../assets/icons/aboutWave.svg";
+import wave from "../assets/icons/aboutwave.svg";
 
 const About = () => {
   return (
