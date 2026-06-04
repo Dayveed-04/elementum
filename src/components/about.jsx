@@ -73,7 +73,7 @@ const About = () => {
           <img
             src={bottomTriangle}
             alt=""
-            className="absolute -top-10 left-8 w-20 pointer-events-none z-0"
+            className="absolute -top-10 left-14 w-22 pointer-events-none z-0"
           />
 
           {/* Circular image */}
@@ -89,7 +89,7 @@ const About = () => {
           <img
             src={bottomTriangle}
             alt=""
-            className="absolute -bottom-2 -right-1 w-20 pointer-events-none z-20"
+            className="absolute -bottom-2 -right-1 w-22 pointer-events-none z-20"
           />
         </div>
 
